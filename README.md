@@ -1,6 +1,6 @@
 # k-nn-conv
 
-K1707 · 空间卷积 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1707 · 空间卷积 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 一维有效带步幅空间卷积（Cross-Correlation）算子，校验卷积核尺寸与步幅并验证输出长度公式。
 
@@ -11,7 +11,7 @@ K1707 · 空间卷积 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_conv;`：
 
 ```sh
-k add kense-labs/k-nn-conv --version "^0.1.0"
+k add kense-labs/k-nn-conv --version "^0.1.1"
 k lock
 k audit
 ```
