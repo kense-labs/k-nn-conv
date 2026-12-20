@@ -1,4 +1,4 @@
-namespace core;
+namespace nn_conv_core;
 
 import std;
 

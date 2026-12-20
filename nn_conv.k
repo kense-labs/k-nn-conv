@@ -1,7 +1,7 @@
 namespace nn_conv;
 
 import std;
-import .internal.core;
+import .internal.nn_conv_core;
 
 struct Conv1DOut {
     ok:      bool    = false,
@@ -24,7 +24,7 @@ fn convolve(x: const f64[:], kernel: const f64[:], stride: i64, bias: f64) -> Co
     let out_len = (n - k) / stride + 1;
     var out = Conv1DOut { ok: true, rc: 0, out_len: out_len, .. };
     for i in 0..out_len {
-        out.data[i] = core::conv_dot(x, kernel, i * stride, k) + bias;
+        out.data[i] = nn_conv_core::conv_dot(x, kernel, i * stride, k) + bias;
     }
     return out;
 }
